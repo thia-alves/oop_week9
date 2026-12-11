@@ -12,3 +12,17 @@ public class Product {
     public String getName() {
         return name;
     }
+
+    public double getPrice() {
+        return price;
+    }
+
+    public double calculatePrice() {
+        return price;
+    }
+
+    @Override
+    public String toString() {
+        return name + " | Base price: " + price;
+    }
+}
